@@ -1,0 +1,69 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "726912",
+      "title": "Introduction to GDAL",
+      "videos": 8,
+      "translated": 8,
+      "articles": 0,
+      "cues": 897,
+      "durationSeconds": 5176.07,
+      "pending": []
+    },
+    {
+      "courseId": "609956",
+      "title": "Oracle SQL Developer: Mastering its Features + Tips & Tricks",
+      "videos": 43,
+      "translated": 43,
+      "articles": 2,
+      "cues": 1555,
+      "durationSeconds": 12960.911999999998,
+      "pending": []
+    },
+    {
+      "courseId": "2659034",
+      "title": "Learning the Open Source GIS Stack: Web Mapping w/ Geoserver",
+      "videos": 22,
+      "translated": 22,
+      "articles": 1,
+      "cues": 2224,
+      "durationSeconds": 13008.750000000004,
+      "pending": []
+    },
+    {
+      "courseId": "1283224",
+      "title": "Manage spatial data with Microsoft SQL  Server",
+      "videos": 22,
+      "translated": 22,
+      "articles": 0,
+      "cues": 2348,
+      "durationSeconds": 14469.050000000003,
+      "pending": []
+    },
+    {
+      "courseId": "1343814",
+      "title": "SQL Server Performance Tuning Part 1",
+      "videos": 37,
+      "translated": 37,
+      "articles": 0,
+      "cues": 4347,
+      "durationSeconds": 21398.660000000003,
+      "pending": []
+    },
+    {
+      "courseId": "1446866",
+      "title": "SQL Server Performance Tuning Part 2",
+      "videos": 41,
+      "translated": 41,
+      "articles": 0,
+      "cues": 5984,
+      "durationSeconds": 27296.299999999996,
+      "pending": []
+    }
+  ],
+  "videos": 173,
+  "cues": 17355,
+  "translator": "Codex",
+  "translationApiUsed": false
+}

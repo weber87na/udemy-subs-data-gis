@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:726912:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "726912",
+    "slug": "gdal_basics",
+    "title": "Introduction to GDAL",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 8,
+    "articles": 0,
+    "cues": 897
+  },
+  "lectures": [
+    {
+      "lectureId": "4347738",
+      "title": "Welcome to the Course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/4347738.json",
+      "sha256": "060a8f8ac2657afe8b5c98b2a92324a50abe7e2561cbdfd3555e9a3ad0bf8237",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "4347740",
+      "title": "What is GDAL?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/4347740.json",
+      "sha256": "9f55ced0d4c8f8210069e748dcea9034bbd96e963a1d2b2d21fa3e25514c0583",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "5050590",
+      "title": "Raster commands in GDAL: gdalinfo, gdal merge, gdal_contour",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/5050590.json",
+      "sha256": "8b62e2567742375901f4fc3fb7c29ef321fb30330a1cd0ac163535c54ce45542",
+      "cueCount": 135
+    },
+    {
+      "lectureId": "5045106",
+      "title": "Raster commands in GDAL: gdal_dem, gdal_calc, gdalmanage",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/5045106.json",
+      "sha256": "3cefd0b4961465066f72cfac14c2b5676b4b77799e41a0e7545ffe863d9e5054",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "4347742",
+      "title": "Work Project in Raster: Multi-Criteria Habitat Identification",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/4347742.json",
+      "sha256": "37849ec800409c9615fbf5179bbe4908710581868d9f50f0a48d8ce47f420bdd",
+      "cueCount": 146
+    },
+    {
+      "lectureId": "4355246",
+      "title": "Making a batch script",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/4355246.json",
+      "sha256": "489921e7a0544ee4f306028f065df019f53d849cfb2abde27677bfb408e937a5",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "5045078",
+      "title": "Work Project in Vector: Finding locations in South Carolina",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/5045078.json",
+      "sha256": "bd290d8a4eedebd742f4d141ec1d78eedee9d00cf9bb473fbe46167a695b5c65",
+      "cueCount": 162
+    },
+    {
+      "lectureId": "5045518",
+      "title": "Write your own ETL module",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/5045518.json",
+      "sha256": "471191c8373f90e7fa866b9a5a28fad592b60530d78243f42fdf45e28c9e225a",
+      "cueCount": 126
+    }
+  ]
+}

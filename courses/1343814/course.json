@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1343814:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1343814",
+    "slug": "sql-server-performance-tuning-part-1",
+    "title": "SQL Server Performance Tuning Part 1",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 37,
+    "articles": 0,
+    "cues": 4347
+  },
+  "lectures": [
+    {
+      "lectureId": "8612300",
+      "title": "DOWNLOAD APPLICATIONS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612300.json",
+      "sha256": "6ebf1ae9814a70ee9a63f0b0f887059f92229e3d7c9f76fdc7b99d6650264607",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "8612290",
+      "title": "SQL Performance Tuning Part 1",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612290.json",
+      "sha256": "a1d411d6f8e60d8fce43ad9c7730aea8af64f0b22c85616ffa2c176a5bfb2b5e",
+      "cueCount": 138
+    },
+    {
+      "lectureId": "8612306",
+      "title": "CREATE A VIRTUAL MACHINE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612306.json",
+      "sha256": "62a0f819e6ec7df68fa53151d8fe1891a342ca5688411b3d538ada66c8c2f93d",
+      "cueCount": 228
+    },
+    {
+      "lectureId": "8612314",
+      "title": "CONFIGURING WINDOWS SERVER",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612314.json",
+      "sha256": "4ef640b18fd15c260abab66bb8c1e710f9a34894e18dea847ba605f0b126e711",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "8612330",
+      "title": "INSTALLING SQL SERVER 2016 PART 1",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612330.json",
+      "sha256": "2811df23c363464cc26d43874283086e9926b73ef23ebb940906d838e1f3742d",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "8612332",
+      "title": "INSTALLING SQL SERVER 2016 PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612332.json",
+      "sha256": "1e76a298ae84e64b048a53b25fd85ef7e1ebc0193eee6342ea50b39461b809ca",
+      "cueCount": 150
+    },
+    {
+      "lectureId": "8612334",
+      "title": "INSTALLING SSMS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612334.json",
+      "sha256": "883428b26a0c7ab3954edcb3dd8aaf108b0fdd109a3de87f1840de4b469b19ed",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "8612336",
+      "title": "RESTORING DATABASE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612336.json",
+      "sha256": "33158aa59dd3c7fc63618698dc47429f361b07cca77b152958c3afff1572bf41",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "8612338",
+      "title": "WHAT IS SQL PERFORMANCE TUNING",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612338.json",
+      "sha256": "ea85918e629055b29efa28b14f3b6dc4e25d5ab367a4ed21f74f0cd14869c1f5",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "8612342",
+      "title": "HARDWARE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612342.json",
+      "sha256": "6d9c69389198c9fa32918605a84bb8f6b13f6b56db1b33e0cb74dccc170262bd",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "8612346",
+      "title": "DETAIL KNOWLEDGE OF PARTS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612346.json",
+      "sha256": "cc30d620bec4cfd49dccc8c249a55bb1cab74ccc88fabf70fe9e01eaffbf9ad1",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "8612354",
+      "title": "AUTOGROWTH SETTING AND QUIZ 1",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612354.json",
+      "sha256": "ec542219137a9b50df0db0f80403502e31b3390a2536abc555245d6f1678d92d",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "8612358",
+      "title": "INDEXES",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612358.json",
+      "sha256": "1e4f0ca1f607889d714926a45f0bb15dd435558716fb3918dbee800d76db157c",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "8612360",
+      "title": "WHAT IS INDEXING",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612360.json",
+      "sha256": "88eddb153ddfd8c935d820818538d301945c85e30b09cb551db67e2d97e134a9",
+      "cueCount": 176
+    },
+    {
+      "lectureId": "8612368",
+      "title": "CREATE A CLUSTERED INDEX WITH PK",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612368.json",
+      "sha256": "33a925fab60562d5ecb5dc157e92ed67c8bc44184af68cb47df28325458286a6",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "8612370",
+      "title": "NON CLUSTERED INDEX",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612370.json",
+      "sha256": "b4f4542a918e1076fc37dfdb6cdd42873005b639e0841e58adf0eea98aab5883",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "8612372",
+      "title": "B TREE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612372.json",
+      "sha256": "9ebc1e6143b20bc02670a0e6e498fdaa521d876cce3d984c99dbd7850c2ccca3",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "8612374",
+      "title": "B TREE NON CLUSTER INDEX",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612374.json",
+      "sha256": "200c5694ab8e714ee619007efa8946144a519fb4e5afc48c7a23f38ebe46f087",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "8612376",
+      "title": "ANATOMY OF SQL PAGE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612376.json",
+      "sha256": "ffd729909a20911bb65906e99679b620bb137da3890047f4d313219ebbb876d8",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "8612378",
+      "title": "CAUSING A PAGE SPLIT",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612378.json",
+      "sha256": "71005a94654c2c8d570a9262a12b2b09f118754107753824bb2afbf51a088062",
+      "cueCount": 252
+    },
+    {
+      "lectureId": "8612380",
+      "title": "TYPES OF INDEXES",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612380.json",
+      "sha256": "f76675b3033267344ed3485bd3a6238a18539919cca4e204c2a6cb5dedf8874f",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "8612382",
+      "title": "WHAT IS THE QUERY OPTIMIZER",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612382.json",
+      "sha256": "4031e114abac124ae10948c7e7328b0ec83f1e57b92e4e40b4741742d918d37a",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "8612384",
+      "title": "OPERATORS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612384.json",
+      "sha256": "b80efe2f9626b0efa7863b20390a05ea782aa030d03dc6619b99e0764e3523f0",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "8612386",
+      "title": "TABLE SCAN",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612386.json",
+      "sha256": "cfc99bbcc5ea0b279e990e3b1c4093988b5642140ece6c70c8c0ee96acb64a5a",
+      "cueCount": 216
+    },
+    {
+      "lectureId": "8612388",
+      "title": "NON CLUSTERED INDEX PART 1 AND QUIZ 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612388.json",
+      "sha256": "30927409814d00aa2306d96056052aa98b471306b4fb7e5134079a592f081279",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "8612390",
+      "title": "NON CLUSTERED INDEX PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612390.json",
+      "sha256": "d2bb988c7c7d845e73b053de3b66147013a6b1aee91e02e8bfa0b1d8de116f67",
+      "cueCount": 141
+    },
+    {
+      "lectureId": "8612392",
+      "title": "ORDER OF COLUMN IN NON CLUSTERED INDEX",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612392.json",
+      "sha256": "6bd2e9cfc1d9a93c7c0f506ad47491ceb467798da2e38246fe90c4e595d4971f",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "8612394",
+      "title": "FILTER NON CLUSTERED INDEX",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612394.json",
+      "sha256": "999b6edae78f35254955a6354fe7e3376fba5abcc4d5598b702fae54e0e52ead",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "8612396",
+      "title": "SORT OPERATOR",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612396.json",
+      "sha256": "0cd7136f5be2d2b04f6d8fd6d39ca135b34af0e5619dc5a0763419a96eceb604",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "8612398",
+      "title": "JOIN OPERATORS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612398.json",
+      "sha256": "065a6175745afa25c18cd04173c6af9ad08cae744e5081b779b9bb89a1ba4688",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "8612400",
+      "title": "STATISTICS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612400.json",
+      "sha256": "053efa15a180500d9b2d6c4045c4230af55241935dbbea92da904596fb02da55",
+      "cueCount": 209
+    },
+    {
+      "lectureId": "8688938",
+      "title": "What is Locking?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8688938.json",
+      "sha256": "7aa4ccc42ea56c8eaa2927602c10cb6561b5c38888ed18aec3d90a5200e5426f",
+      "cueCount": 129
+    },
+    {
+      "lectureId": "8688940",
+      "title": "What is blocking?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8688940.json",
+      "sha256": "b9a562ae95e1385ba78b15c7f3aa61e00e5f41d9491d8a6829ec7c4c030da80c",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "8612404",
+      "title": "DEADLOCKS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612404.json",
+      "sha256": "2cfe2c0c5efc6b282c739ce28f22339ba1b2b95b7d2d2af96ee5a1010c9fce47",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "8612406",
+      "title": "WAIT STATISTICS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612406.json",
+      "sha256": "0d61688cbe87a9fcd357b881727d307fbb57d702171bf5c58acf36a30293db66",
+      "cueCount": 176
+    },
+    {
+      "lectureId": "8612408",
+      "title": "RECOMPILATIONS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612408.json",
+      "sha256": "e902d098b079c6cf5e978c4c8137127e89f51296a5fd647fde5347a1f06c8960",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "8612410",
+      "title": "TEMPDB AND QUIZ 3",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/8612410.json",
+      "sha256": "901e0178696d5d30441bc688c902f4c9df15d72ab0d4cfc7a8dcb4bd8bd6b216",
+      "cueCount": 181
+    }
+  ]
+}

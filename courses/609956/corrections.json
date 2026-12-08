@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "approvedCorrections": [
+    {
+      "id": "legacy-bin-escape-609956-18020197",
+      "courseId": "609956",
+      "lectureId": "18020197",
+      "originalSha256": "5b964863e6684dc1bfb5e23c8c54c3d9d6af99ce8f01d21c9dac3a83d2121c01",
+      "exportSha256": "7acba4a8ace99687db37f15cba013fde2a7f28c4162ce115677fc498a45c47be",
+      "sourceHash": "0cef79a4134937cc19b140c5dfcdb94ef11d46acef1ac1ae32f51898de13f861",
+      "cueIndexes": [
+        23,
+        24
+      ],
+      "changes": [
+        {
+          "cue": 23,
+          "field": "zh",
+          "before": "到 sqldeveloper\bin，",
+          "after": "到 sqldeveloper\\bin，",
+          "reason": "Restore literal Windows \\bin path; a legacy JSON escape encoded \\b as ASCII 8."
+        },
+        {
+          "cue": 24,
+          "field": "zh",
+          "before": "而是到 ide\bin，",
+          "after": "而是到 ide\\bin，",
+          "reason": "Restore literal Windows \\bin path; a legacy JSON escape encoded \\b as ASCII 8."
+        }
+      ],
+      "sourceEnglishAndTimingUnchanged": true,
+      "reason": "Two published legacy Traditional Chinese path strings contained backspace characters instead of literal \\bin; the English source explicitly supplies these Windows paths. Narrow migration correction approved by root."
+    }
+  ]
+}

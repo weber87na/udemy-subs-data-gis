@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:2659034:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "2659034",
+    "slug": "foss4g_geoserver",
+    "title": "Learning the Open Source GIS Stack: Web Mapping w/ Geoserver",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 22,
+    "articles": 1,
+    "cues": 2224
+  },
+  "lectures": [
+    {
+      "lectureId": "16963752",
+      "title": "Introduction to the course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/16963752.json",
+      "sha256": "af71b08ca26e2c00e83861ef8c82d830387003b0e9aeec7d7cb153c5ddcb6883",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "17767508",
+      "title": "An interesting comparison of strategies to implement Internet based GIS",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "16963778",
+      "title": "Introduction to the data we'll use in the course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/16963778.json",
+      "sha256": "1cd9f25e6c10afe68849bfc1fc5f01656ce3a93d7b3b59fee21c589c7d992dd6",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "16963782",
+      "title": "Installing Geoserver",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/16963782.json",
+      "sha256": "244c2e021048b1dfd31c1121bc28d0f9e1d05957163c27c64c62f36f6bd400e8",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "17817030",
+      "title": "Install Postgres",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/17817030.json",
+      "sha256": "84291ac88a46d06e13feede5c4495e4d54891babaf5c33594277a2a08fa4c0e7",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "17817046",
+      "title": "Install QGIS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/17817046.json",
+      "sha256": "bf6878717619255932a349293566babfe7904d66467bf72cb1bcba8337e47abf",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "17817146",
+      "title": "Loading data into Postgres",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/17817146.json",
+      "sha256": "c859a6d49bd3be6b83a05228d5919b92ab89ffc4bd242a0b44019af7e3ae6257",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "16963794",
+      "title": "Starting Geoserver and Navigating the interface",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/16963794.json",
+      "sha256": "607e57544a9659f2f8f637aa6d571001b47eab6628ab669e4aad0b65f93a26a1",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "16963880",
+      "title": "Creating workspaces and stores",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/16963880.json",
+      "sha256": "b70b6636345af9485dada1bcabe5527462e53a5d7f8ea006444331badc84d469",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "16963896",
+      "title": "Adding layers from different stores",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/16963896.json",
+      "sha256": "2ddd57e54349beba56c7453851b89e1ba364e16a4f97a232918a0ca5d9d9701e",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "16963884",
+      "title": "Styling layers",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/16963884.json",
+      "sha256": "490a5196ed726b9532175638e248689bcdd86f9344d43bc509fa14444d40713d",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "16963902",
+      "title": "Understanding WMS and WFS",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/16963902.json",
+      "sha256": "5f4297117643243aacb533a20f269a350fc38b242db081c1be7dac34e23be0bc",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "16963924",
+      "title": "Modification with CQL",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/16963924.json",
+      "sha256": "1352b81f02c11a1a0f125e421164e51686a960802348bae7b345adfe2e1a1c2e",
+      "cueCount": 173
+    },
+    {
+      "lectureId": "16964018",
+      "title": "Passing a variable to the server and returning the results",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/16964018.json",
+      "sha256": "1cd98b7cc61c8c90127de69ac2931c0e47abbbb33f5e35069fa4efb44ea2560e",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "16963926",
+      "title": "Postgres Views",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/16963926.json",
+      "sha256": "9fb0a63e1044cbe24589501bc1685832456c65fa4560fc227468e4ea72cf3983",
+      "cueCount": 153
+    },
+    {
+      "lectureId": "18173390",
+      "title": "Don't be afraid, you can do this..",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18173390.json",
+      "sha256": "e398aabefd63f47f84bf99d7393933d489400f6955af794a589fec6373040c1e",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "16963962",
+      "title": "A basic Open Layers Map",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/16963962.json",
+      "sha256": "f52c8647dd044a067fc413fdd080f2a0dcf179c65ad17d75b37919adef4295f9",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "16963976",
+      "title": "Using Openlayers to Request Specific Data from Geoserver",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/16963976.json",
+      "sha256": "bd3ec324dcedd0c8caa1f95aab4e5d3ba3de7e5b4166ac75202947866745e352",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "16963984",
+      "title": "Using CQL  and OpenLayers to Request  ad-hoc data from Geoserver",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/16963984.json",
+      "sha256": "ebc748f937eba7f2e3e37f412b2a810457e491271fefcad8ec966ad4fd6c8835",
+      "cueCount": 203
+    },
+    {
+      "lectureId": "18145348",
+      "title": "Allowing the user to control their experience",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18145348.json",
+      "sha256": "05fd9b31466dcb5fe7c14b974ff44a22297742cc2802e6debf3e785c1fccf8d8",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "18154870",
+      "title": "Using CQL  and OpenLayers to Request  ad-hoc data from Geoserver (part 2)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18154870.json",
+      "sha256": "b7ee5b549f39a7088df2d00aea0081112408004390e28f94c6e7b38bb0518bc7",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "16963994",
+      "title": "Mouse Interaction in Openlayers to Trigger Geoserver Responses",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/16963994.json",
+      "sha256": "1fdfa6ec433f181861ade39bbd1bd1db53f776d55d9b92daa58fbe7a7d07e95e",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "16963998",
+      "title": "Adding Vector Data from Geoserver to Your Open Layers Application",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/16963998.json",
+      "sha256": "748837701455e30015407ab3419768bd534050af1db24078e4a36461c584031f",
+      "cueCount": 160
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:609956:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "609956",
+    "slug": "oracle-sql-developer-tips-and-tricks",
+    "title": "Oracle SQL Developer: Mastering its Features + Tips & Tricks",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 43,
+    "articles": 2,
+    "cues": 1555
+  },
+  "lectures": [
+    {
+      "lectureId": "18020151",
+      "title": "Course Structure and How to Take Advantage of it",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/18020151.json",
+      "sha256": "6136617deecbb6d2b90dc35e7c28d51b0a9b62616fa06a150ae87b9a33307070",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "18020143",
+      "title": "What this course IS and IS NOT",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/18020143.json",
+      "sha256": "b6d14ac1e4c18e4bb793b55e0570efe79a227a0a2e950132388c069b935e49b2",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "6492310",
+      "title": "Reminder: You need an Oracle Database Already Installed!  Don’t have one?",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "3664668",
+      "title": "Downloading and installing SQL Developer",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/3664668.json",
+      "sha256": "ce8c23b1d84b5bb021716e51869930473f21078a6e2b3cf7c2c74284b736007a",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "18020161",
+      "title": "Introduction (SDB)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/18020161.json",
+      "sha256": "38fa0d603b01665e12f7861d49c4c093811157d18017ae579887f128779d4488",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "18020165",
+      "title": "User Interface Basics",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/18020165.json",
+      "sha256": "f27ba857c5b3a048b21e9d2c86c0b3c2807493b6394792c1653b89354c3cdfbf",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "18020175",
+      "title": "Creating and Organizing Database Connections",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/18020175.json",
+      "sha256": "3efb5d9344a364e67984d241477151b0579966ca96dfa6bd75828de12684e58d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "18020177",
+      "title": "Working with the Worksheet",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/18020177.json",
+      "sha256": "3fe305c5ecb33a091b0acadb686d13d02abd6f06d355ebdc7ff49f756c65a5a3",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "18020185",
+      "title": "Working with the Results’ Grid",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/18020185.json",
+      "sha256": "dfaca9096e7087fc068a9b0b5c10e64c5a9b08b46c2963c4126589efca782762",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "18020189",
+      "title": "Introduction (UC)",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020189.json",
+      "sha256": "75e1f1bbf0f59485574004f5b6bd3000713a8272c46f1f596b63329b390910ca",
+      "cueCount": 4
+    },
+    {
+      "lectureId": "18020197",
+      "title": "Changing the Language",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020197.json",
+      "sha256": "7acba4a8ace99687db37f15cba013fde2a7f28c4162ce115677fc498a45c47be",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "18020199",
+      "title": "Disabling Features you Don't Need",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020199.json",
+      "sha256": "0e68b6cc42b68b00d71d64fd95f8664a7b5e8673d874869b9e1f3eac6496bf73",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "18020201",
+      "title": "Improving the way Data is Displayed",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020201.json",
+      "sha256": "0d2f2d33485bb5aa4760732b37bd13779379478f07afcce3f9f44454018b519b",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "18020205",
+      "title": "Advanced Code Formatting",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020205.json",
+      "sha256": "819ec59c10a89b9139ae66e51797eb88b44cb03101bcd81c78c6a015fe16f015",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "18020207",
+      "title": "Navigation Filtering",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020207.json",
+      "sha256": "cc84b7293a93b1e48edc1ec5f5dbe1d92e564e463c645350c5d9d70886e67993",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "18020209",
+      "title": "Customizing Fonts and Syntax Colors for Eye Comfort",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/18020209.json",
+      "sha256": "98b3e07f5e195c940ddf2dedcd06b618fc704490a88d049f26fbb3986de936a9",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "18020215",
+      "title": "Introduction (R)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020215.json",
+      "sha256": "cabc88def7e8578da89ce25af512dfda529761a4e66624afa0d41c4ad54cb713",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "18020365",
+      "title": "Predefined Reports Overview and Reports Basics",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020365.json",
+      "sha256": "da4ae126e522c03c6340a55425d708e9ca6e988866393e9e858f52a2b96a4fe7",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "18020367",
+      "title": "User-Defined Reports Basics",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020367.json",
+      "sha256": "d819c51209fa66cdc1e7b7fc5dbf5f59bb2feb7a900ba61c180ccc4b09bec9bc",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "18020397",
+      "title": "Master-Detail and Drill Down Reports",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020397.json",
+      "sha256": "cc5d2cc3b6c7a1cb6d653cb62d4febe3b982978bfac22108da70d5e32939d695",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "18020399",
+      "title": "Gauge Reports",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020399.json",
+      "sha256": "7544159886a7d2707fe392c6f284181bc58827f3cc443456b378aab2981ef41c",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "18020401",
+      "title": "Chart Reports",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020401.json",
+      "sha256": "cde020c368d9fcc65ee7c8884a8800e55315acd8a5e3ef5865fa113c4a95c24c",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "18020403",
+      "title": "Exporting and Sharing Reports",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18020403.json",
+      "sha256": "330d98617eb46d3b2f45e124c34f7bd5f9bb5383671021e617436a3815d5969c",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "18206210",
+      "title": "A Final Reports' Trick",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/18206210.json",
+      "sha256": "9f9364244295bfceade8aaf8c4f5d6c577ed4e842a02f670da18b4ffdb44a798",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "18528862",
+      "title": "Introduction (MUF)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18528862.json",
+      "sha256": "cddef701fdb2bb8f73e069006efc33116445b4f50d45bea475cee685cfb0532e",
+      "cueCount": 5
+    },
+    {
+      "lectureId": "18020409",
+      "title": "Splitting Worksheets and Document Groups",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020409.json",
+      "sha256": "2ed6cc60442a623dfa303335d1666297011385beaecab313ef0eed20963c948b",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "18020411",
+      "title": "Exporting data",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020411.json",
+      "sha256": "1234b3843fba49e1343e50c326d63489b7f57c6e85aa77adbace3f034edfd90f",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "18020413",
+      "title": "Code Templates",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020413.json",
+      "sha256": "de2f2093a6cb693e525391891b38c9826c29dd121f4531a2fd008a54ae5f4411",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "18020417",
+      "title": "Code Snippets",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020417.json",
+      "sha256": "8914b372bfd5884a4659744a221b2c3b03003a2dee1b53a80b77aafe825f8380",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "18020421",
+      "title": "Taking Advantage of The Line Gutter",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020421.json",
+      "sha256": "456713768f73f7d6677822a24aea8d787f2f47d6fedde81ad9c20a1e5d6561e1",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "18020475",
+      "title": "Performing Local Searches on Your Results",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020475.json",
+      "sha256": "4856a930f9bda714137babea448d080711e0b663a2f196e410857722269a1d0b",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "18020481",
+      "title": "Testing Program Units Smartly",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020481.json",
+      "sha256": "b8b2b2d9bec0b6de324f7cf85f1aea64e927ebca8f8f7235f1e97875fcdb40f6",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "18020483",
+      "title": "Debugging Program Units Smartly",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020483.json",
+      "sha256": "69ff66b6c7949b8faf7ae1841a7366c1c3be3c2286f8ad18ed85c20f34f554b5",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "18020487",
+      "title": "Finding Database Objects",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020487.json",
+      "sha256": "55141ee56fa7b47a6f839174c859c2716048133305415dda9d6796c77bf1a186",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "18020491",
+      "title": "Getting Information about a Database Object",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020491.json",
+      "sha256": "5ce2d3b7e2de2493071f20fda675ac7d2fdadc40247babbccfd53e59dfedf065",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "18020495",
+      "title": "Oracle Folks Love Drag & Drop",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020495.json",
+      "sha256": "4aa5dd7ed6c109f806c6082ca31b53d0b78bfbffb6794e87c867a51e3112f119",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "18020497",
+      "title": "Generating Relational Diagrams",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020497.json",
+      "sha256": "e316ebb26b17518ba3fbd56c47320087758f1f648506f3028033fe2dcf4375d5",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "18020503",
+      "title": "Navigating Your Code",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020503.json",
+      "sha256": "1929d9b38081ba5a52fe6a198806b277beb1339a42c49982dceb9afe0da410c7",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "18020505",
+      "title": "Performance Tuning Features",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020505.json",
+      "sha256": "35670b5386b93d273f2e89092a1ba5f4c61061d671830b517a8fdb6c19a98820",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "18020509",
+      "title": "Displaying Gauges",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020509.json",
+      "sha256": "6f4c6296e3e8dfe36064d1c5713758ad49bdfea9be8a328191d4fc36a46296e5",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "18020511",
+      "title": "Useful Tips and Shortcuts 1",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020511.json",
+      "sha256": "1571165a7b0cbde130f6fd4fc134d987c2ccb9ea26d0d78b3d5b3c1ddfbeea58",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "18020515",
+      "title": "Useful Tips and Shortcuts 2",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/18020515.json",
+      "sha256": "0e4ed8f2180dea184724f127c55778b3535e7aa1276c652f98c92cc160eaa5aa",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "3664776",
+      "title": "Using HTML in SQL and in preferences",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/3664776.json",
+      "sha256": "bef3e2f5b6c88d7b743966759b80771a35bde3d495d8bf68aed986cdd947c9d8",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "6492296",
+      "title": "Appendix 1:  Installing Oracle Database Express Edition 18c On Windows",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/6492296.json",
+      "sha256": "5685fc7fffed227107764d5f977214a82b3d78aff4bd778a06894f4029db6d7c",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "5898512",
+      "title": "Bonus Lecture: Discounts for other courses",
+      "section": 7,
+      "status": "article"
+    }
+  ]
+}

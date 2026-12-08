@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1283224:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1283224",
+    "slug": "sqlserver-spatial",
+    "title": "Manage spatial data with Microsoft SQL  Server",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 22,
+    "articles": 0,
+    "cues": 2348
+  },
+  "lectures": [
+    {
+      "lectureId": "7464094",
+      "title": "Install SQL Server and SQL Server Management Studio",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/7464094.json",
+      "sha256": "edfe5279048f9cf6521624f726cb71105ef5af0d06ab1b057418669cffba378e",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "7464964",
+      "title": "Install Data",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/7464964.json",
+      "sha256": "061519d2befac60d96f06d09809f7f7af54818b4b9e5537b74a3164e14cf0a02",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "7465024",
+      "title": "Course Overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/7465024.json",
+      "sha256": "21b9e90cff264a770b1a3cf64d019f0efd232086a377cc86c236fe2944fca897",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "7468704",
+      "title": "Is Spatial Special?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/7468704.json",
+      "sha256": "0b981078dc3940fed0caaaeb73a43b35f8a8c42673825348ff648447ba7d93ac",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "7468898",
+      "title": "Why SQL is Superior",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/7468898.json",
+      "sha256": "871df7b48f8d0ce242f5870c7c9aca4fa9838b1ac405ba6dd7b902e882f85d6a",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "7471640",
+      "title": "Numeric Data Types",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/7471640.json",
+      "sha256": "da5490279cfd4e2cf38d347293ee6ad523a3280a80ecb525000a4abd9d77a142",
+      "cueCount": 166
+    },
+    {
+      "lectureId": "7471690",
+      "title": "Boolean operations",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/7471690.json",
+      "sha256": "c0212848f4b0b70a4fb391c2940dcf87da749b498e0f82bdc7d32f5349571a14",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "7472446",
+      "title": "Character Operations",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/7472446.json",
+      "sha256": "d3fb9363c9255b91ab7a6cd65eea139d5b6499d5078a49105fca874cbdfa1269",
+      "cueCount": 112
+    },
+    {
+      "lectureId": "7472468",
+      "title": "Date and Time Functions",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/7472468.json",
+      "sha256": "1be8459c14d064f3edf9ca7087c7a6a1cb7f28059b371808748ed257ec16b76d",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "7478124",
+      "title": "Spatial Functions",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/7478124.json",
+      "sha256": "7e39d56b792c33ff7d0cb6ef94bda403f0d76f7d13a15f2066e67c51fe96d800",
+      "cueCount": 173
+    },
+    {
+      "lectureId": "7482722",
+      "title": "Select Statement",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/7482722.json",
+      "sha256": "8aef1eb22498d42d126792b65b133a3554a9d736483a45a38974421a709f26b8",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "7482830",
+      "title": "Group By Statement",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/7482830.json",
+      "sha256": "4b7fc543cac51a3c9aba599502f2501aef2cb487f6862ea5ab2b419528da0da2",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "7482990",
+      "title": "Case Statement",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/7482990.json",
+      "sha256": "48c3d7e5bd0882c9fa72f05099999fa0e69bfe4035dbf6bdaebd1d3ed15744be",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "7483282",
+      "title": "SQL Potpourri",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/7483282.json",
+      "sha256": "7d178602bf0c18e50f237e12961f3b2a7f472d4784ffbc0fe3cc6e9263f9eaa1",
+      "cueCount": 166
+    },
+    {
+      "lectureId": "7483504",
+      "title": "Editing data in SQL Server",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/7483504.json",
+      "sha256": "eb339e9f78f4165498d853d4b5680fee3f934fcbca3158491bcdcbeb8956e164",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "7484302",
+      "title": "Spatial Type Functions",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/7484302.json",
+      "sha256": "ef535e01782149273a794114509d178ac92d42a5b0c910f7d7e3a4989cc61899",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "7484472",
+      "title": "Spatial Functions (mop up)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/7484472.json",
+      "sha256": "0b8999a8ce71f4be33339f2a836f9871734f431adcf5ee4a9a89ebd4c2e204c0",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "7499624",
+      "title": "Nearest Neighbor Index",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/7499624.json",
+      "sha256": "3faa27dc247b66a5291449733baa1dc2b9a19daa0f1f3ba839d7c737c35e44c1",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "7499868",
+      "title": "Huff Model for Retail Gravitation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/7499868.json",
+      "sha256": "a94db82b947261339cf1f2689c61adc941d9eaba29b6db7edcc338a874aa6673",
+      "cueCount": 140
+    },
+    {
+      "lectureId": "7502008",
+      "title": "variogram of last spring frost data",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/7502008.json",
+      "sha256": "6dbc75f4b486f5ef28384f66fab30b6bd932f2678a728b5152d77b2b51c7296d",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "7502012",
+      "title": "flooding and emergency response",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/7502012.json",
+      "sha256": "f27870db3d60ff544814bb8020cc34a9bdd86c1a61d4ec9b35523985b88613e6",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "7499500",
+      "title": "Course completion, and where to go next",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/7499500.json",
+      "sha256": "f72b7ec0d9fc6414aa07c856c264250a932eadab218f0b669dce66bfd8f62395",
+      "cueCount": 45
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：資料庫／SQL／GIS 地圖",
+  "courses": [
+    {
+      "courseId": "726912",
+      "slug": "gdal_basics",
+      "title": "Introduction to GDAL",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 8,
+        "articles": 0,
+        "cues": 897
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-data-gis/releases/download/course-726912-v1.0.0/course-726912-zh-Hant-v1.0.0.zip",
+        "sha256": "3c586febfe7e98f3d4bebe9eb061ffd3d2f859f682e07dd7c75c52e78dc4c796",
+        "bytes": 64144
+      }
+    },
+    {
+      "courseId": "609956",
+      "slug": "oracle-sql-developer-tips-and-tricks",
+      "title": "Oracle SQL Developer: Mastering its Features + Tips & Tricks",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 43,
+        "articles": 2,
+        "cues": 1555
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-data-gis/releases/download/course-609956-v1.0.0/course-609956-zh-Hant-v1.0.0.zip",
+        "sha256": "f4a4a9ccc08e845410db39e6d991ed56c7264d0062ddd0520add0a13b6f79907",
+        "bytes": 182655
+      }
+    },
+    {
+      "courseId": "2659034",
+      "slug": "foss4g_geoserver",
+      "title": "Learning the Open Source GIS Stack: Web Mapping w/ Geoserver",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 22,
+        "articles": 1,
+        "cues": 2224
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-data-gis/releases/download/course-2659034-v1.0.0/course-2659034-zh-Hant-v1.0.0.zip",
+        "sha256": "e95d48650ac94b7b8188ec9aa02b8a42b54956e687d79e9b26ea94853b3db2e3",
+        "bytes": 172330
+      }
+    },
+    {
+      "courseId": "1283224",
+      "slug": "sqlserver-spatial",
+      "title": "Manage spatial data with Microsoft SQL  Server",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 22,
+        "articles": 0,
+        "cues": 2348
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-data-gis/releases/download/course-1283224-v1.0.0/course-1283224-zh-Hant-v1.0.0.zip",
+        "sha256": "2324b6714e4d22460aebf3ceb4862dc84f9aec2bc8b3d1cc054811a455324c42",
+        "bytes": 174885
+      }
+    },
+    {
+      "courseId": "1343814",
+      "slug": "sql-server-performance-tuning-part-1",
+      "title": "SQL Server Performance Tuning Part 1",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 37,
+        "articles": 0,
+        "cues": 4347
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-data-gis/releases/download/course-1343814-v1.0.0/course-1343814-zh-Hant-v1.0.0.zip",
+        "sha256": "c11bbc2c3c82ad9e01615019ab5cd86ab3171e855a852017a3e6f718393a6af4",
+        "bytes": 308368
+      }
+    },
+    {
+      "courseId": "1446866",
+      "slug": "sql-server-performance-tuning-part-2",
+      "title": "SQL Server Performance Tuning Part 2",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 41,
+        "articles": 0,
+        "cues": 5984
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-data-gis/releases/download/course-1446866-v1.0.0/course-1446866-zh-Hant-v1.0.0.zip",
+        "sha256": "e6f89b51218d21aa9b7ac071b514169ebd7af38d80dd88cf519c01fc12d18e61",
+        "bytes": 401163
+      }
+    }
+  ]
+}

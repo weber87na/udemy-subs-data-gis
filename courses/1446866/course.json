@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:1446866:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "1446866",
+    "slug": "sql-server-performance-tuning-part-2",
+    "title": "SQL Server Performance Tuning Part 2",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 41,
+    "articles": 0,
+    "cues": 5984
+  },
+  "lectures": [
+    {
+      "lectureId": "9979840",
+      "title": "PRE REQUISTES TO SQL SERVER PERFORMANCE TUNING PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9979840.json",
+      "sha256": "792b0fccffd5bf40fbd6c12ba33679e0bf5a98b5871f1a7588fed4711b8a6ca8",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "9977820",
+      "title": "DOWNLOADING THE APPLICATIONS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977820.json",
+      "sha256": "45fba8ce99d56c57fa79bc65a72e88a5dcef511f2eed87693145f4c57c1a57af",
+      "cueCount": 166
+    },
+    {
+      "lectureId": "9977834",
+      "title": "CREATING VM AND INSTALLING WINDOWS 2016 OS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977834.json",
+      "sha256": "9fbb547c4328493ad5303f7fa4117f3291162b41a504c8980c979df0087c5f09",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "9977836",
+      "title": "INSTALLING SQL 2017",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977836.json",
+      "sha256": "39b430a9424b2fd3726b1a34d750e271ac06120d53a10bd4c092db04bd230831",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "9977840",
+      "title": "INSTALLING SQL 2017 PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977840.json",
+      "sha256": "7e6f727a3addb9594e1769fe6dc71759792ef07d28fae744a033c76bd3b1b8c1",
+      "cueCount": 174
+    },
+    {
+      "lectureId": "9977848",
+      "title": "SQL SERVER VERSION COMPARISON",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977848.json",
+      "sha256": "a73bef9b3b05f1696eb28fdc5c793e3a817681a995acdbc911e0e10dc761e4ba",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "9977866",
+      "title": "PERFMOM",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977866.json",
+      "sha256": "9ea58470b20d134e436e0f356c6fa3f5ac6babd5e143fea39236ed344dba69b5",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "9977872",
+      "title": "PERFORMANCE COUNTERS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977872.json",
+      "sha256": "73fdc5f1dd8655590570a678f67a91750be59b85744de4f41cc5bd48177a8ba5",
+      "cueCount": 270
+    },
+    {
+      "lectureId": "9977874",
+      "title": "SAVING PERMON COUNTERS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977874.json",
+      "sha256": "a0fbb14778fdb29163fd11e6f98f977506321e18b8f746753acb4ba84834737a",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "9977878",
+      "title": "DATA COLLECTION SET",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977878.json",
+      "sha256": "1533fcc7d9a2ef42753c59fd771e3b977729eb52b18f5f913d6a800fa4e9919d",
+      "cueCount": 131
+    },
+    {
+      "lectureId": "9977882",
+      "title": "DATA COLLECTION SET PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977882.json",
+      "sha256": "f8a072fc787bab68640911c2c4e08b7f95e0db294678fc44dd534756fb4d300d",
+      "cueCount": 190
+    },
+    {
+      "lectureId": "9977886",
+      "title": "ADDING ADVENTUREWORKS 2017",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977886.json",
+      "sha256": "3c37aa22a0b6f0b0dd70ce3b81b3e66a229c15601f884cf33a09509409ea165d",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "9977890",
+      "title": "ANALYSIS OF METRICS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977890.json",
+      "sha256": "5f7df3f5fb019808c3550a9f04aaa155c34f75a9ac969e02c1569906882365ce",
+      "cueCount": 211
+    },
+    {
+      "lectureId": "9977892",
+      "title": "BASELINE CPU",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977892.json",
+      "sha256": "e9ca77382f90a59a4f00c42b4e039beb265a93d4fd5016aedba773f1de152b30",
+      "cueCount": 213
+    },
+    {
+      "lectureId": "9977902",
+      "title": "SQL PROFILER",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977902.json",
+      "sha256": "d07a1f8475d19bac434253997d304195a2ea65893cafd2b76c9a70bf9c26afce",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "9977904",
+      "title": "LIMIT PROFILER DATA",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977904.json",
+      "sha256": "2938740fa2eb4d838ba659ec547fa97128922b0b2c8d5d537474804388b9f844",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "9977912",
+      "title": "PERFMON AND PROFILER",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977912.json",
+      "sha256": "29b2ca27839b2f2d21039b5682484be86aebebc6cc9f843a8513a6a025c58908",
+      "cueCount": 135
+    },
+    {
+      "lectureId": "9977916",
+      "title": "EXTENDED EVENTS PART 1",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9977916.json",
+      "sha256": "33c38a337209005fa5b9500eb2133d8328d872161a1c57973faba2944138b48b",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "9978024",
+      "title": "EXTENDED EVENTS PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978024.json",
+      "sha256": "696d095df570a5be2732089da5d9770c3e44189e18dd458118cb1122358a5cdb",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "9978054",
+      "title": "EXTENDED EVENTS SESSION SCRIPT",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978054.json",
+      "sha256": "81fff07a866af1a16d5bbcfb6c45a69704c6d820aef4acaab41634071cd108bd",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "9978098",
+      "title": "FIND LONGEST RUNNING QUERY",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978098.json",
+      "sha256": "8fc7e47be08d89e840e2f79c542efe973d011d1b61a30b0d5b48cb66e51b66ed",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "9978106",
+      "title": "DMVS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978106.json",
+      "sha256": "e4845e65198c4d97e32694d5762c33768b25edde2f6d4c3afa137c0855193880",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "9978108",
+      "title": "SETTING UP QUERY STORE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978108.json",
+      "sha256": "3289f155ce37f2446ad9b13812deb06b28cd48c7a87070788347ada0b667b30a",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "9978114",
+      "title": "QUERY STORE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978114.json",
+      "sha256": "4d1e46c599f1c300130e4bf7477d93a96912d1e2a8b595f566319577386c8103",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "9978118",
+      "title": "QUERY STORE PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978118.json",
+      "sha256": "6133de83348b5214d67bef63f84b688936607031c4909da6e7bc81e07c8a959a",
+      "cueCount": 221
+    },
+    {
+      "lectureId": "9978120",
+      "title": "FORCED PLAN",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978120.json",
+      "sha256": "74e24b5f9e0b40d4fb8246b3aee75eb542ec3e147f75858fd6056df0a7dcdc8a",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "9978122",
+      "title": "FORCED PLAN PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978122.json",
+      "sha256": "d545b3fc4a7c959943380eca52a0f17021abb83aabd7869c128d08ca8bc338df",
+      "cueCount": 141
+    },
+    {
+      "lectureId": "9978124",
+      "title": "INDEXING AND FRAGMETATION",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978124.json",
+      "sha256": "6338456694fe3e754a6a660f8c7ff89863a25e8038d683af57a4122c80e535e1",
+      "cueCount": 155
+    },
+    {
+      "lectureId": "9978138",
+      "title": "SQL AGENT JOB FOR INDEX AND OLA",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978138.json",
+      "sha256": "964799cf1607a0725eb80fc9c4e94ca3c55d9289211596f03f9d4e6d84fff8f0",
+      "cueCount": 157
+    },
+    {
+      "lectureId": "9978142",
+      "title": "SQL AGENT JOB FOR INDEX AND OLA PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978142.json",
+      "sha256": "dffa7f0ea24d45cacda5a8f7acd68f5e636a84bd7179491f5ae090380998a9e2",
+      "cueCount": 155
+    },
+    {
+      "lectureId": "9978150",
+      "title": "DTA INDEXING AND QUERY STORE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978150.json",
+      "sha256": "ceeaf64c2a088de0514b25a5391a269a07aa0d403dd68866a194aa5683efd713",
+      "cueCount": 249
+    },
+    {
+      "lectureId": "9978158",
+      "title": "SOLVING RECOMPILATION",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978158.json",
+      "sha256": "ba8b4b3359c1f9e6395d538b232a3c6a98a59d5b7e427e912a44a6847f75fa2f",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "9978306",
+      "title": "SOLVING COMPILATION PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978306.json",
+      "sha256": "762274abc8943b4a6a81a9f4b514fd248e3561782cd04ace9311be19e790b30d",
+      "cueCount": 234
+    },
+    {
+      "lectureId": "9978318",
+      "title": "RESOVLING PAGE SPLITS PART 1",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978318.json",
+      "sha256": "06032f8e8bdd48d3a21cfe6065d4969548ad8089f4753f731b0716e4a6d7ddf8",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "9978378",
+      "title": "RESOVLING PAGE SPLITS PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978378.json",
+      "sha256": "f1a33c731c88027a4d0238d921a907e98ec97cb76487755f42459a517500aa4b",
+      "cueCount": 217
+    },
+    {
+      "lectureId": "9978380",
+      "title": "VIEWING PAGE SPLITS VIA EXTENDED EVENTS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978380.json",
+      "sha256": "8e2b02fff285951b834774898f3ee57bea1410bab9bb8e5e937750ade7929385",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "9978386",
+      "title": "RESOLVING BLOCKING ISSUES",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978386.json",
+      "sha256": "4cd5306a864bfae143405eec138a85749dc83de3fa9e202bf31a1becbcf09a41",
+      "cueCount": 208
+    },
+    {
+      "lectureId": "9978388",
+      "title": "TEMPDB PERFORMANCE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978388.json",
+      "sha256": "6d4c26ac8d66d220944f11314b49e8a07a23d068734d6491d286542425ff9e04",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "9978552",
+      "title": "TEMPDB PERFORMANCE PART 2",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978552.json",
+      "sha256": "0d77b56149a6e2e137bb4633f536b264e6f9e8c48cc6ed8a1f5edca30bf3ba74",
+      "cueCount": 158
+    },
+    {
+      "lectureId": "9978392",
+      "title": "DATABASE BACKUPS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978392.json",
+      "sha256": "6b3833491bc7f8099e553b0f916ee0961cfed3c11ee5d7acb73598f428ff54e2",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "9978394",
+      "title": "WAIT STATS",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/9978394.json",
+      "sha256": "8e08e4219633e8e471c71fa6bee35c4dd20f284b476db4f229c2b7f3e09f7c68",
+      "cueCount": 227
+    }
+  ]
+}
